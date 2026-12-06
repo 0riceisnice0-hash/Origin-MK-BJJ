@@ -18,7 +18,7 @@ export const coaches = [
     ],
   },
   {
-    name: 'Steve Freezer', role: 'BJJ & Judo coach', grade: 'Judo Black Belt · BJJ Brown Belt · British Masters Champion', image: '/coaches/steve.png', focus: 'Gi · takedowns · lapel systems',
+    name: 'Steve Freezer', role: 'BJJ & Judo coach', grade: 'Judo Black Belt · BJJ Black Belt · British Masters Champion', image: '/coaches/steve.png', focus: 'Gi · takedowns · lapel systems',
     bio: 'Steve combines extensive experience in Judo, Brazilian Jiu-Jitsu and competitive grappling with a coaching approach built around technical efficiency.',
     profile: [
       "A British Masters National BJJ Champion and British Masters Judo bronze medallist, Steve understands how to apply technique against genuine resistance.",

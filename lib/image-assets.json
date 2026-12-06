@@ -104,7 +104,7 @@
   "/coaches/steve.png": {
     "src": "/images/coaches/steve-1400.webp",
     "width": 1414,
-    "height": 2000,
+    "height": 1620,
     "srcSet": "/images/coaches/steve-480.webp 480w, /images/coaches/steve-900.webp 900w, /images/coaches/steve-1400.webp 1400w"
   },
   "/brand/origin-logo.jpg": {
